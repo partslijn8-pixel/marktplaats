@@ -1,6 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <admarkt:ads xmlns:admarkt="http://admarkt.marktplaats.nl/schemas/1.0">
   <admarkt:ad>
+    <admarkt:vendorId>17062861</admarkt:vendorId>
+    <admarkt:sellerName>Partslijn.nl</admarkt:sellerName>
+    <admarkt:title>Gebruikte hydraulische kraan van DHOLLANDIA met een hefvermogen van 1000 kg - 17062861</admarkt:title>
+    <admarkt:description><![CDATA[Hydraulische kraan van DHOLLANDIA met een hefvermogen van 1000 kg . Inclusief bedieningskast en overige accessoirs . Geschikt voor diverse modellen vrachtwagens                             <strong class="Yjhzub" data-complete="true" data-processed="true">Onderdeelnummer: 17062861                                                                                                                                                                                                                                                             Referentienummer:V V-5000</strong>]]></admarkt:description>
+    <admarkt:categoryId>2922</admarkt:categoryId>
+    <admarkt:url>https://partslijn.nl/product/gebruikte-hydraulische-kraan-van-dhollandia-met-een-hefvermogen-van-1000-kg-17062861/</admarkt:url>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:price>120000</admarkt:price>
+    <admarkt:phoneNumber>+31614318232</admarkt:phoneNumber>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:status>ACTIVE</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.35-PM-3.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.36-PM-7.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.36-PM-6.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.36-PM.-Small-6.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.37-PM-2.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.37-PM.s-2.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.37-PM.v-2.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.37-PM.x-2.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.37-PM.z-2.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.35-PM1-2.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.36-PM.n-2.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.37-PM.a-Small-2.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.37-PM.d-Small-2.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.35-PM-Small-3.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.36-PM.k-Small-2.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.36-PM.m-2.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.36-PM.l-1.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.37-PM.s-1.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.37-PM.b-2.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.37-PM.c-2.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.35-PM11-2.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.36-PM.j-2.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.37-PM.d.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.37-PM.s.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-9.52.37-PM.f-3.jpeg"/>
+    </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>6</admarkt:cpc>
+      <admarkt:autobid>false</admarkt:autobid>
+      <admarkt:totalBudget>5000</admarkt:totalBudget>
+      <admarkt:dailyBudget>1100</admarkt:dailyBudget>
+    </admarkt:budget>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>5000</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>1704BM</admarkt:location>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:condition>used</admarkt:condition>
+    <admarkt:mpn>17062861</admarkt:mpn>
+  </admarkt:ad>
+  <admarkt:ad>
     <admarkt:vendorId>PL-79708</admarkt:vendorId>
     <admarkt:sellerName>Partslijn.nl</admarkt:sellerName>
     <admarkt:title>Gebruikte koelvloeistofslang (met snelkoppelingen) voor Mercedes Benz E-Klasse (W212) 2009-2013 – A2125018282</admarkt:title>
