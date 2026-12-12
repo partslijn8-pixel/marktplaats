@@ -114577,61 +114577,6 @@ part nummer : 86610A6010]]></admarkt:description>
     </admarkt:attributes>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>2K5807363</admarkt:vendorId>
-    <admarkt:sellerName>Partslijn.nl</admarkt:sellerName>
-    <admarkt:title>Gebruikte Bumper achter voor Volkswagen caddy 2015</admarkt:title>
-    <admarkt:description><![CDATA[Gebruikte Bumper<br>
-<br>
- <br>
-<br>
-Onderdeelnummer: 2K5807363<br>
-<br>
-Referentienummer: G-250815-0129]]></admarkt:description>
-    <admarkt:categoryId>2922</admarkt:categoryId>
-    <admarkt:url>https://partslijn.nl/product/gebruikte-bumper-achter-voor-vw2015/</admarkt:url>
-    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
-    <admarkt:price>8000</admarkt:price>
-    <admarkt:phoneNumber>+31614318232</admarkt:phoneNumber>
-    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:status>ACTIVE</admarkt:status>
-    <admarkt:media>
-      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2024/10/DSC01411.jpg"/>
-      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2024/10/DSC01411.jpg"/>
-      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2024/10/DSC01412.jpg"/>
-      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2024/10/DSC01413.jpg"/>
-      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2024/10/DSC01414.jpg"/>
-      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2024/10/DSC01415.jpg"/>
-      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2024/10/DSC01416.jpg"/>
-      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2024/10/DSC01417.jpg"/>
-    </admarkt:media>
-    <admarkt:budget>
-      <admarkt:cpc>6</admarkt:cpc>
-      <admarkt:autobid>false</admarkt:autobid>
-      <admarkt:totalBudget>5000</admarkt:totalBudget>
-      <admarkt:dailyBudget>1100</admarkt:dailyBudget>
-    </admarkt:budget>
-    <admarkt:shippingOptions>
-      <admarkt:shippingOption>
-        <admarkt:shippingType>SHIP</admarkt:shippingType>
-        <admarkt:cost>5000</admarkt:cost>
-        <admarkt:time>2d-5d</admarkt:time>
-      </admarkt:shippingOption>
-      <admarkt:shippingOption>
-        <admarkt:shippingType>PICKUP</admarkt:shippingType>
-        <admarkt:location>1704BM</admarkt:location>
-      </admarkt:shippingOption>
-    </admarkt:shippingOptions>
-    <admarkt:condition>used</admarkt:condition>
-    <admarkt:brand>Vw</admarkt:brand>
-    <admarkt:mpn>2K5807363</admarkt:mpn>
-    <admarkt:attributes>
-      <admarkt:attribute>
-        <admarkt:attributeName>kleur</admarkt:attributeName>
-        <admarkt:attributeValue>zwart</admarkt:attributeValue>
-      </admarkt:attribute>
-    </admarkt:attributes>
-  </admarkt:ad>
-  <admarkt:ad>
     <admarkt:vendorId>GJR950221</admarkt:vendorId>
     <admarkt:sellerName>Partslijn.nl</admarkt:sellerName>
     <admarkt:title>Gebruikte Achterbumper voor mazda 6 2014</admarkt:title>
