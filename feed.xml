@@ -68216,47 +68216,6 @@ Referentienummer: A-250812-0005]]></admarkt:description>
     <admarkt:mpn>K8D217F954</admarkt:mpn>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>63217162300</admarkt:vendorId>
-    <admarkt:sellerName>Partslijn.nl</admarkt:sellerName>
-    <admarkt:title>Gebruikte achterlicht BMW 3 Series (E92) 2007-2010 – 63217162300</admarkt:title>
-    <admarkt:description><![CDATA[Gebruikt rood achterlicht (buitenste achterlichtunit). Voorzien van een rode lens met horizontale ribbels en een donker rechthoekig gedeelte in het boven-middendeel.<br>
-<br>
-onderdeelnummer: 63217162300<br>
-Referentie: T-250911-0747]]></admarkt:description>
-    <admarkt:categoryId>2922</admarkt:categoryId>
-    <admarkt:url>https://partslijn.nl/product/gebruikte-achterlicht-bmw-3-series-e92-2007-2010-63217162300/</admarkt:url>
-    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
-    <admarkt:price>8000</admarkt:price>
-    <admarkt:phoneNumber>+31614318232</admarkt:phoneNumber>
-    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:status>ACTIVE</admarkt:status>
-    <admarkt:media>
-      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/07/DSC06537.jpg"/>
-      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/07/DSC06538.jpg"/>
-      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/07/DSC06539-1.jpg"/>
-    </admarkt:media>
-    <admarkt:budget>
-      <admarkt:cpc>6</admarkt:cpc>
-      <admarkt:autobid>false</admarkt:autobid>
-      <admarkt:totalBudget>5000</admarkt:totalBudget>
-      <admarkt:dailyBudget>1100</admarkt:dailyBudget>
-    </admarkt:budget>
-    <admarkt:shippingOptions>
-      <admarkt:shippingOption>
-        <admarkt:shippingType>SHIP</admarkt:shippingType>
-        <admarkt:cost>5000</admarkt:cost>
-        <admarkt:time>2d-5d</admarkt:time>
-      </admarkt:shippingOption>
-      <admarkt:shippingOption>
-        <admarkt:shippingType>PICKUP</admarkt:shippingType>
-        <admarkt:location>1704BM</admarkt:location>
-      </admarkt:shippingOption>
-    </admarkt:shippingOptions>
-    <admarkt:condition>used</admarkt:condition>
-    <admarkt:brand>BMW</admarkt:brand>
-    <admarkt:mpn>63217162300</admarkt:mpn>
-  </admarkt:ad>
-  <admarkt:ad>
     <admarkt:vendorId>A2538859601</admarkt:vendorId>
     <admarkt:sellerName>Partslijn.nl</admarkt:sellerName>
     <admarkt:title>Gebruikte voorbumper Mercedes Benz GLC W253 (2019-2022) - A2538859601</admarkt:title>
