@@ -1,6 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <admarkt:ads xmlns:admarkt="http://admarkt.marktplaats.nl/schemas/1.0">
   <admarkt:ad>
+    <admarkt:vendorId>63178089526-1</admarkt:vendorId>
+    <admarkt:sellerName>Partslijn.nl</admarkt:sellerName>
+    <admarkt:title>Gebruikte mistlamp rechtsvoor led voor BMW 3 Serie (G20 / G21) 2018-2024 – 63178089526 (Copy)</admarkt:title>
+    <admarkt:description><![CDATA[Gebruikte mistlamp rechtsvoor led voor BMW 3 Serie (G20 / G21) 2018-2024<br>
+<br>
+Onderdeelnummer: 63178089526<br>
+<br>
+Overige nummers: 63.17-8 089 526-06, 11321100000, 1132.110.0000<br>
+<br>
+Referentienummer: T-260801-1841<br>
+<br>
+Staat: gebruikt, originele BMW LED mistlamp, nette lens, bevestigingspunten heel]]></admarkt:description>
+    <admarkt:categoryId>2922</admarkt:categoryId>
+    <admarkt:url>https://partslijn.nl/product/gebruikte-mistlamp-rechtsvoor-led-voor-bmw-3-serie-g20-g21-2018-2024-63178089526-copy/</admarkt:url>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:price>8000</admarkt:price>
+    <admarkt:phoneNumber>+31614318232</admarkt:phoneNumber>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:status>ACTIVE</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-16.23.35.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/parts-photos/t-260801-1941-02.jpg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/parts-photos/t-260801-1941-03.jpg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-16.23.03.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-16.23.35.jpeg"/>
+    </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>6</admarkt:cpc>
+      <admarkt:autobid>false</admarkt:autobid>
+      <admarkt:totalBudget>5000</admarkt:totalBudget>
+      <admarkt:dailyBudget>1100</admarkt:dailyBudget>
+    </admarkt:budget>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>5000</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>1704BM</admarkt:location>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:condition>used</admarkt:condition>
+    <admarkt:mpn>63178089526-1</admarkt:mpn>
+  </admarkt:ad>
+  <admarkt:ad>
     <admarkt:vendorId>17062861</admarkt:vendorId>
     <admarkt:sellerName>Partslijn.nl</admarkt:sellerName>
     <admarkt:title>Gebruikte hydraulische kraan van DHOLLANDIA (DH-LM.10) met een hefvermogen van 1000 kg Voor Iveco-vrachtwagens -  2017 - 17062861</admarkt:title>
