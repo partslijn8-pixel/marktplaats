@@ -69190,6 +69190,62 @@ Referentie: A-260624-1587]]></admarkt:description>
     <admarkt:mpn>620227019R</admarkt:mpn>
   </admarkt:ad>
   <admarkt:ad>
+    <admarkt:vendorId>A2048807847</admarkt:vendorId>
+    <admarkt:sellerName>Partslijn.nl</admarkt:sellerName>
+    <admarkt:title>Gebruikte voorbumper Mercedes Benz C klasse 220 AMG - (2011-2014) - A2048807847</admarkt:title>
+    <admarkt:description><![CDATA[Gebruikte Mercedes Benz C klasse 220 AMG voor bumper komt met de grille.<br>
+<br>
+Onderdeelnummer: A2048807847<br>
+Referentie: A-260624-1586]]></admarkt:description>
+    <admarkt:categoryId>2922</admarkt:categoryId>
+    <admarkt:url>https://partslijn.nl/product/gebruikte-mercedes-benz-c-klasse-220-amg-2011-2014-voorbumper-a2048807847/</admarkt:url>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:price>45000</admarkt:price>
+    <admarkt:phoneNumber>+31614318232</admarkt:phoneNumber>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:status>ACTIVE</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-17.01.37.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/06/IMG_0852.jpg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/06/IMG_0855-rotated.jpg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/06/IMG_0856-rotated.jpg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-17.01.02.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-17.01.01.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-17.01.03.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-17.01.37.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-17.01.38.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-17.01.43.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-17.01.44.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-17.01.45.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-17.01.04.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-17.01.42.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-17.01.41.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-17.01.40.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-17.01.39.jpeg"/>
+      <admarkt:image url="https://partslijn.nl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-17.01.46.jpeg"/>
+    </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>6</admarkt:cpc>
+      <admarkt:autobid>false</admarkt:autobid>
+      <admarkt:totalBudget>5000</admarkt:totalBudget>
+      <admarkt:dailyBudget>1100</admarkt:dailyBudget>
+    </admarkt:budget>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>5000</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>1704BM</admarkt:location>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:condition>used</admarkt:condition>
+    <admarkt:brand>Mercedes Benz</admarkt:brand>
+    <admarkt:mpn>A2048807847</admarkt:mpn>
+  </admarkt:ad>
+  <admarkt:ad>
     <admarkt:vendorId>50032559</admarkt:vendorId>
     <admarkt:sellerName>Partslijn.nl</admarkt:sellerName>
     <admarkt:title>gebruikt achterbumper Opel Corsa F (2019-2026) -50032559</admarkt:title>
